@@ -65,10 +65,6 @@ Area	What I'm Exploring
   <img src="https://img.shields.io/badge/Vercel-0A1628?style=for-the-badge&logo=vercel&logoColor=D4AF37" alt="Vercel" />
 </p>These technologies represent my current learning journey and interests. I'm continuously developing my skills through practice, experimentation, and projects.
 
-📈 GitHub Analytics
-<div align="center">  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mubaraq13&show_icons=true&hide_border=true&bg_color=0A1628&title_color=D4AF37&icon_color=D4AF37&text_color=C9D1D9&rank_icon=github" alt="Mubaraq's GitHub Stats" />  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubaraq13&layout=compact&hide_border=true&bg_color=0A1628&title_color=D4AF37&text_color=C9D1D9&langs_count=8" alt="Mubaraq's Top Languages" /></div>🤝 Let's Connect
-I'm always happy to connect with fellow computer science students, data enthusiasts, developers, and technology professionals.
-
 I enjoy exchanging ideas about computer science, data analytics, Python, SQL, statistical analysis, data science, and software development.
 <div align="center">  <a href="https://github.com/mubaraq13">
     <img src="https://img.shields.io/badge/GitHub-mubaraq13-D4AF37?style=for-the-badge&logo=github&logoColor=D4AF37&labelColor=0A1628" alt="GitHub" />
