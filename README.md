@@ -4,8 +4,6 @@ COMPUTER SCIENCE STUDENT
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=D4AF37&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Exploring+Data+Analytics+%26+Data+Science;Turning+Data+Into+Insights;Learning+Python%2C+R+%26+SQL;Building+Technology+Through+Code" alt="Typing SVG" />
 </p><p>
   <img src="https://img.shields.io/badge/EDUCATION-COMPUTER%20SCIENCE-D4AF37?style=flat-square&labelColor=0A1628" alt="Computer Science" />
-  <img src="https://img.shields.io/badge/INTEREST-DATA%20ANALYTICS-D4AF37?style=flat-square&labelColor=0A1628" alt="Data Analytics" />
-  <img src="https://img.shields.io/badge/INTEREST-DATA%20SCIENCE-D4AF37?style=flat-square&labelColor=0A1628" alt="Data Science" />
 </p><p>
   <a href="https://github.com/mubaraq13">
     <img src="https://img.shields.io/badge/GitHub-mubaraq13-D4AF37?style=for-the-badge&logo=github&logoColor=D4AF37&labelColor=0A1628" alt="GitHub Profile" />
