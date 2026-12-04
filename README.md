@@ -1,7 +1,7 @@
 <div align="center">✦ MUBARAQ
 COMPUTER SCIENCE STUDENT
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=D4AF37&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Exploring+Data+Analytics+%26+Data+Science;Turning+Data+Into+Insights;Learning+Python%2C+R+%26+SQL;Building+Technology+Through+Code" alt="Typing SVG" />
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=D4AF37&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Exploring+Data+Analytics+%26+Data+Science;Turning+Data+Into+Insights;Learning+Python+%26+SQL;Web+Dev%3A+HTML%2C+CSS%2C+JavaScript+%26+TypeScript;Frameworks%3A+React%2C+Node.js%2C+PHP+%26+Laravel;Building+Technology+Through+Code" alt="Typing SVG" />
 </p><p>
   <img src="https://img.shields.io/badge/EDUCATION-COMPUTER%20SCIENCE-D4AF37?style=flat-square&labelColor=0A1628" alt="Computer Science" />
 </p><p>
